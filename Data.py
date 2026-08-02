@@ -1,4 +1,6 @@
 import ColorGuessing
+import numpy as np
+
 
 colors = {
     # Basic / Core Colors
